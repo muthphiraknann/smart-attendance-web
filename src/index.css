@@ -1,0 +1,14 @@
+/* OWNER: ខី វណ្ណារ៉ុង ONLY — Style 9 Ocean Blue & Sky Cyan */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Battambang', 'Plus Jakarta Sans', sans-serif;
+  background-color: #F0F9FF;
+  color: #0F172A;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Kantumruy Pro', 'Plus Jakarta Sans', sans-serif;
+}
