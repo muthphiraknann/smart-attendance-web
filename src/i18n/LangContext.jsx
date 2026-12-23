@@ -126,11 +126,15 @@ export function LangProvider({ children }) {
   //   </LangContext.Provider>
   // );
 
-  const changeLang = () => setLang((prev) => (prev === 'km' ? 'en' : 'km'));
+  const changeLang = () => setLang((prev) => {
+    const next = prev === 'km' ? 'en' : 'km';
+    localStorage.setItem('smartattend_lang', next);
+    return next;
+  });
   const t = (key) => translations[lang]?.[key] || key;
 
   return (
-    <LangContext.Provider value={{ lang, setLang, changeLang, t }}>
+    <LangContext.Provider value={{ lang, setLang, changeLang, toggleLang: changeLang, t }}>
       {children}
     </LangContext.Provider>
   );

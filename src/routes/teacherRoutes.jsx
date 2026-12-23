@@ -1,13 +1,6 @@
 // OWNER: ស្រិល ម៉េងទី ONLY — ហាម ភិរ៉ាក់នាន់ កែ ឬ លុប!
-import { Route } from 'react-router-dom';
-import LoginPage from '../pages/auth/LoginPage';
-import TeacherDashboard from '../pages/teacher/TeacherDashboard';
-import MyClassesPage from '../pages/teacher/MyClassesPage';
-import ProjectorQrPage from '../pages/teacher/ProjectorQrPage';
-import AttendanceRosterPage from '../pages/teacher/AttendanceRosterPage';
-import StudentsDevicePage from '../pages/teacher/StudentsDevicePage';
-
-import { Route } from 'react-router-dom';
+import { Navigate, Route } from 'react-router-dom';
+import Layout from '../components/Layout';
 import LoginPage from '../pages/auth/LoginPage';
 import TeacherDashboard from '../pages/teacher/TeacherDashboard';
 import MyClassesPage from '../pages/teacher/MyClassesPage';

@@ -30,8 +30,8 @@ export default function Layout({ children, title = 'SmartAttend' }) {
   const teacherNav = [
     { to: '/teacher/dashboard', label: t('dashboard'), icon: LayoutDashboard },
     { to: '/teacher/classes', label: t('myClasses'), icon: BookOpen },
-    { to: '/teacher/projector-qr', label: t('projectorQr'), icon: QrCode },
-    { to: '/teacher/attendance', label: t('attendanceRoster'), icon: ClipboardCheck },
+    { to: '/teacher/projector', label: t('projectorQr'), icon: QrCode },
+    { to: '/teacher/roster', label: t('attendanceRoster'), icon: ClipboardCheck },
     { to: '/teacher/students', label: t('studentsDevice'), icon: Smartphone },
   ];
 
