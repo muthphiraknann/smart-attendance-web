@@ -20,7 +20,7 @@ import {
 } from 'lucide-react';
 import { useLang } from '../i18n/LangContext';
 
-export default function Layout({ children, title = 'SmartAttend' }) {
+export default function Layout({ children, role = 'TEACHER', title = 'SmartAttend' }) {
   const { lang, toggleLang, t } = useLang();
   const navigate = useNavigate();
   const [sidebarOpen, setSidebarOpen] = useState(false);
